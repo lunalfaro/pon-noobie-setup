@@ -1,0 +1,227 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║               📘 PON PERSONALIZADO NOOBIE - ÍNDICE PRINCIPAL                 ║
+║                                                                              ║
+║              Tu guía completa de principiante a SaaS builder                 ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🎯 TU MISIÓN (en 3-4 horas):
+
+Construir un sistema que:
+✅ Indexa documentos de cliente en Dropbox
+✅ Crea Knowledge Graph en Notion
+✅ Usa determinismo (reglas) + fallback IA
+✅ Soporta múltiples clientes (sin costo extra)
+✅ Te da un asistente personal para investigación
+
+════════════════════════════════════════════════════════════════════════════════
+
+📚 ESTRUCTURA DE ESTUDIO:
+
+Tienes 3 TOMOS (cada uno ~1 hora de lectura + acción):
+
+┌─ TOMO I: RÁPIDA (30 min lectura + 2 horas acción)
+│  Archivo: PON-NOOBIE-TOMO-I-GUIA-RAPIDA.md
+│  ├─ Compra VPS (Hetzner)
+│  ├─ Conecta via SSH
+│  ├─ Ejecuta script automático
+│  ├─ Configura dominio (DuckDNS)
+│  └─ ¡Funciona!
+│
+├─ TOMO II: DETALLADA (1.5 horas lectura, sin acción)
+│  Archivo: PON-NOOBIE-TOMO-II-DETALLADA.md
+│  ├─ Entiende cada concepto (VPS, Docker, Linux, etc)
+│  ├─ Por qué cada paso
+│  ├─ Cómo funciona multi-tenant
+│  ├─ Seguridad explicada
+│  └─ Troubleshooting detallado
+│
+└─ TOMO III: CÓDIGO (Copy-paste ready)
+   Archivo: PON-NOOBIE-TOMO-III-CODIGO.md
+   ├─ docker-compose.yml (lista para copiar)
+   ├─ install-noobie.sh (script automático)
+   ├─ nginx.conf (configuración servidor)
+   ├─ init.sql (base de datos)
+   ├─ .env (variables secretas)
+   └─ Scripts auxiliares
+
+════════════════════════════════════════════════════════════════════════════════
+
+🚀 CÓMO EMPEZAR (3 OPCIONES):
+
+OPCIÓN A: "Quiero hacerlo YA" (Recomendado)
+──────────────────────────────────
+1. Lee TOMO I (30 min)
+2. Sigue cada paso
+3. Cuando no entiendas algo, consulta TOMO II
+4. Copy-paste código de TOMO III
+5. ✅ En ~3 horas, funciona
+
+OPCIÓN B: "Quiero entender TODO primero"
+──────────────────────────────────
+1. Lee TOMO II completo (1.5 horas)
+2. Ahora lee TOMO I (conociendo conceptos)
+3. Copy-paste de TOMO III con seguridad
+4. ✅ En ~4 horas, funciona + entiende
+
+OPCIÓN C: "No tengo tiempo, muéstrame solo comandos"
+──────────────────────────────────
+1. Ve a TOMO III
+2. Copia archivos
+3. Ejecuta comandos
+4. Cuando algo falle, vuelve a TOMO I/II
+
+════════════════════════════════════════════════════════════════════════════════
+
+📋 CHECKLIST ANTES DE EMPEZAR:
+
+Tienes:
+□ Email (para registrarte en Hetzner)
+□ Tarjeta de crédito/débito (para pagar VPS)
+□ Terminal en tu PC (CMD en Windows, Terminal en Mac/Linux)
+□ Navegador web
+□ 3-4 horas libres
+
+No necesitas:
+□ Conocimiento de Linux
+□ Experiencia con Docker
+□ Dinero (después de primer pago VPS €14/mes)
+□ Ser programador
+
+════════════════════════════════════════════════════════════════════════════════
+
+💰 COSTOS:
+
+Primer mes:
+- Hetzner VPS: €14/mes
+- Dominios: €0 (DuckDNS gratis)
+- SSL: €0 (Let's Encrypt gratis)
+- Total: €14 (~$15 USD)
+
+Recolección de clientes:
+- Cliente 1: Incluido en €14
+- Cliente 2: Incluido en €14
+- Cliente 3: Incluido en €14
+- ... hasta 5-10 clientes en €14
+- Más allá: upgrade a VPS más grande (€83/mes)
+
+════════════════════════════════════════════════════════════════════════════════
+
+🎓 DIAGRAMA RÁPIDO DE LO QUE HARÁS:
+
+INTERNET
+  ↓
+Tus DOMINIOS (gratuito):
+├─ tuyo.duckdns.org (tú)
+├─ empresa-a.duckdns.org (cliente 1)
+└─ empresa-b.duckdns.org (cliente 2)
+  ↓
+TU VPS ÚNICA (€14/mes):
+├─ n8n (máquina de automatización)
+├─ Chroma (búsqueda inteligente)
+├─ Ollama (IA fallback)
+├─ PostgreSQL (base de datos)
+└─ Nginx (portero que separa clientes)
+  ↓
+VPS GRATUITA (Oracle Free):
+└─ Tu asistente personal (investigación)
+
+RESULTADO:
+✅ Múltiples clientes
+✅ Datos separados
+✅ Sistema escalable
+✅ Costo mínimo
+
+════════════════════════════════════════════════════════════════════════════════
+
+📖 ORDEN DE LECTURA:
+
+DÍA 1 (Hoy):
+└─ Lee este archivo (5 min)
+└─ Lee TOMO I (30 min)
+
+DÍA 2 (Mañana):
+└─ Ejecuta pasos de TOMO I (2-3 horas)
+└─ Si algo no funciona, lee TOMO II
+
+DÍA 3+ (Opcional):
+└─ Lee TOMO II para entender mejor
+└─ Agrega más clientes
+└─ Mejora workflows
+
+════════════════════════════════════════════════════════════════════════════════
+
+⚠️ IMPORTANTE:
+
+1. Los TOMOS están en archivos MARKDOWN (.md)
+2. Abre con cualquier editor (VS Code, Notepad++, o navegador)
+3. Sigue PASO A PASO
+4. NO intentes hacer todo de una vez
+5. Si algo falla, lee Troubleshooting en TOMO II
+
+════════════════════════════════════════════════════════════════════════════════
+
+🆘 SI ALGO FALLA:
+
+Problema → Solución
+───────────────────────────────────────────────
+No puedo conectar SSH → TOMO I, Paso 2
+Docker no instala → TOMO III, troubleshooting
+n8n no abre → TOMO I, Paso 6
+PostgreSQL error → TOMO II, base de datos
+Nginx no enruta → TOMO III, nginx.conf
+
+════════════════════════════════════════════════════════════════════════════════
+
+📞 ARCHIVOS NECESARIOS:
+
+Del TOMO III copia estos 5 archivos:
+├─ docker-compose.yml ← Config principal
+├─ install-noobie.sh ← Script que hace MAGIA
+├─ nginx.conf ← Enrutamiento multi-tenant
+├─ init.sql ← Crear tablas BD
+└─ .env ← Contraseñas (CAMBIAR!)
+
+════════════════════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST DE ÉXITO:
+
+Al terminar deberías tener:
+□ VPS en Hetzner corriendo
+□ n8n accesible en https://tuapellido.duckdns.org
+□ PostgreSQL con tablas creadas
+□ Chroma listo para búsquedas
+□ Ollama descargando modelo
+□ Nginx separando clientes
+□ Primer cliente piloto indexando
+
+════════════════════════════════════════════════════════════════════════════════
+
+🎯 SIGUIENTES PASOS (DESPUÉS DE ESTO):
+
+Una vez termines los 3 TOMOS:
+
+1. TOMO IV: Workflows n8n (crear primer workflow)
+2. TOMO V: Conectar cliente piloto
+3. TOMO VI: Agregar cliente 2+
+4. TOMO VII: Asistente personal en VPS gratuita
+5. TOMO VIII: Monitoreo + backups
+6. TOMO IX: Escalamiento a más clientes
+
+════════════════════════════════════════════════════════════════════════════════
+
+🚀 ¡VAMOS A EMPEZAR!
+
+PRÓXIMO PASO:
+👉 Abre: PON-NOOBIE-TOMO-I-GUIA-RAPIDA.md
+
+Tiempo estimado: 30 minutos leyendo + 2 horas haciendo
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Creado: Enero 30, 2026
+Para: Principiantes absolutos que quieren construir SaaS
+Estado: ✅ Completo y listo para usar
+
+═══════════════════════════════════════════════════════════════════════════════
